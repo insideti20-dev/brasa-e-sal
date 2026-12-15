@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brasa &amp; Sal — restaurante</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--accent:#FF6A2B} /* troque aqui a cor de destaque */
+body{margin:0;background:#0F0F0E}
+html{scroll-behavior:smooth}
+a{color:#F2EFE9;text-decoration:none}a:hover{color:#FFB48F}
+input,select{font:inherit}
+input:focus,select:focus,button:focus-visible,a:focus-visible{outline:2px solid #FFB48F;outline-offset:2px}
+.tab{min-height:46px;padding:0 22px;border-radius:999px;border:1px solid #0F0F0E;background:transparent;color:#0F0F0E;font:600 15px Inter,sans-serif;cursor:pointer}
+.tab[aria-pressed="true"]{background:#0F0F0E;color:#F2EFE9}
+.foto{position:relative;width:100%;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#DDD7CA;color:#55524B;font-size:14px;display:flex;align-items:center;justify-content:center}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div style="background: #0F0F0E; color: #F2EFE9; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.55">
+
+<header style="max-width: 1240px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
+<a href="#topo" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px; letter-spacing: -0.02em">Brasa <span style="color: var(--accent)">&amp;</span> Sal</a>
+<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-size: 15px; font-weight: 500">
+<a href="#casa" style="padding: 12px 0">A casa</a>
+<a href="#menu" style="padding: 12px 0">Menu</a>
+<a href="#contato" style="padding: 12px 0">Contato</a>
+<a href="#reserva" style="padding: 12px 22px; border-radius: 999px; background: var(--accent); color: #0F0F0E; font-weight: 600">Reservar mesa</a>
+</nav>
+</header>
+
+<section id="topo" style="max-width: 1240px; margin: 0 auto; padding: 56px 32px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #B5B0A6">Cozinha de fogo · Jantar de terça a domingo</div>
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(48px, 8vw, 112px); line-height: 0.95; letter-spacing: -0.04em">Tudo passa pela <span style="color: var(--accent)">brasa.</span></h1>
+<p style="margin: 0; max-width: 520px; font-size: 19px; color: #CFCAC0">Ingredientes da estação, lenha de verdade e uma cozinha aberta no meio do salão. Sente, peça devagar e divida os pratos.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#reserva" style="padding: 16px 28px; border-radius: 999px; background: var(--accent); color: #0F0F0E; font-weight: 600">Reservar mesa</a>
+<a href="#menu" style="padding: 16px 28px; border-radius: 999px; border: 1px solid #4A4842; font-weight: 600">Ver o menu</a>
+</div>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; justify-content: center">
+<svg viewBox="0 0 400 400" aria-hidden="true" style="width: 100%; max-width: 440px; height: auto">
+<circle cx="200" cy="200" r="196" fill="#1A1A18" stroke="#33322E" stroke-width="2"/>
+<circle cx="200" cy="200" r="150" fill="#F2EFE9"/>
+<circle cx="200" cy="200" r="112" fill="none" stroke="#D8D3C8" stroke-width="2"/>
+<path d="M200 118c34 30 52 56 52 84a52 52 0 0 1-104 0c0-20 10-36 24-50 2 16 8 24 16 28-4-22 0-42 12-62z" fill="var(--accent)"/>
+<path d="M200 190c14 14 20 24 20 34a20 20 0 0 1-40 0c0-10 6-20 20-34z" fill="#0F0F0E"/>
+<circle cx="322" cy="92" r="26" fill="var(--accent)"/>
+<circle cx="70" cy="318" r="14" fill="#F2EFE9"/>
+</svg>
+</div>
+</section>
+
+<section id="casa" style="border-top: 1px solid #2A2926">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 48px 64px">
+<h2 style="flex: 1 1 380px; min-width: 0; margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -0.03em">Uma casa simples, feita em volta do fogo.</h2>
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 36px">
+<p style="margin: 0; font-size: 19px; color: #CFCAC0">O Brasa &amp; Sal nasceu de uma ideia direta: cozinhar bem o que a estação entrega, sem esconder nada. A grelha fica à vista, o cardápio muda com a feira e a carta de vinhos cabe em uma página.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 180px; min-width: 0; padding-top: 18px; border-top: 2px solid var(--accent)">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px">Grelha à lenha</div>
+<div style="margin-top: 6px; font-size: 15px; color: #B5B0A6">Carnes, peixes e legumes no mesmo fogo.</div>
+</div>
+<div style="flex: 1 1 180px; min-width: 0; padding-top: 18px; border-top: 2px solid var(--accent)">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px">Menu da estação</div>
+<div style="margin-top: 6px; font-size: 15px; color: #B5B0A6">Pratos novos a cada mudança de safra.</div>
+</div>
+<div style="flex: 1 1 180px; min-width: 0; padding-top: 18px; border-top: 2px solid var(--accent)">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px">Para dividir</div>
+<div style="margin-top: 6px; font-size: 15px; color: #B5B0A6">Porções pensadas para a mesa inteira.</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="menu" style="background: #F2EFE9; color: #0F0F0E">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(40px, 6vw, 80px); line-height: 0.95; letter-spacing: -0.04em">Menu</h2>
+<div role="group" aria-label="Seções do menu" style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" class="tab" data-tab="entradas" aria-pressed="true">Entradas</button>
+<button type="button" class="tab" data-tab="principais" aria-pressed="false">Principais</button>
+<button type="button" class="tab" data-tab="sobremesas" aria-pressed="false">Sobremesas</button>
+<button type="button" class="tab" data-tab="bebidas" aria-pressed="false">Bebidas</button>
+</div>
+</div>
+<div class="panel" data-panel="entradas">
+<div style="display: flex; flex-wrap: wrap; gap: 40px 24px">
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/pao-de-fermentacao-natural.jpg" alt="Pão de fermentação natural" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Pão de fermentação natural</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 24</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Manteiga tostada na brasa e flor de sal.</div>
+</div>
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/berinjela-na-brasa.jpg" alt="Berinjela na brasa" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Berinjela na brasa</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 38</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Folhas da estação, limão e ervas.</div>
+</div>
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/polvo-na-chapa.jpg" alt="Polvo na chapa" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Polvo na chapa</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 64</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Creme de batata-doce e páprica defumada.</div>
+</div>
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/queijo-coalho-tostado.jpg" alt="Queijo coalho tostado" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Queijo coalho tostado</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 34</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Tomate, manjericão e melaço de cana.</div>
+</div>
+</div>
+</div>
+<div class="panel" data-panel="principais" hidden>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 24px">
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/peixe-do-dia-na-lenha.jpg" alt="Peixe do dia na lenha" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Peixe do dia na lenha</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 92</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Legumes assados e manteiga de limão.</div>
+</div>
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/costela-de-12-horas.jpg" alt="Costela de 12 horas" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Costela de 12 horas</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 104</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Purê de mandioca e caldo reduzido.</div>
+</div>
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/frango-de-leite-na-brasa.jpg" alt="Frango de leite na brasa" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Frango de leite na brasa</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 78</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Legumes assados e molho de pimenta.</div>
+</div>
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/abobora-assada-na-lenha.jpg" alt="Abóbora assada na lenha" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Abóbora assada na lenha</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 66</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Coalhada, sementes e mel picante.</div>
+</div>
+</div>
+</div>
+<div class="panel" data-panel="sobremesas" hidden>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 24px">
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/pudim-de-leite-queimado.jpg" alt="Pudim de leite queimado" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Pudim de leite queimado</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 28</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Calda escura, quase amarga.</div>
+</div>
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/abacaxi-na-brasa.jpg" alt="Abacaxi na brasa" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Abacaxi na brasa</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 32</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Açúcar mascavo, especiarias e limão.</div>
+</div>
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/torta-de-chocolate.jpg" alt="Torta de chocolate" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Torta de chocolate</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 36</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Chocolate 70% e sal defumado.</div>
+</div>
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/sorvete-da-casa.jpg" alt="Sorvete da casa" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Sorvete da casa</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 30</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Três sabores e amêndoas tostadas.</div>
+</div>
+</div>
+</div>
+<div class="panel" data-panel="bebidas" hidden>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 24px">
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/caipirinha-de-limao-cravo.jpg" alt="Caipirinha de limão-cravo" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Caipirinha de limão-cravo</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 32</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Cachaça envelhecida, limão e açúcar.</div>
+</div>
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/gim-tonica-da-casa.jpg" alt="Gim-tônica da casa" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Gim-tônica da casa</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 38</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Gim, tônica, limão e alecrim.</div>
+</div>
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/vinho-em-taca.jpg" alt="Vinho em taça" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Vinho em taça</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 34</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Tinto, branco ou rosé da carta do mês.</div>
+</div>
+<div style="flex: 1 1 250px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="foto"><span></span><img src="fotos/limonada-com-hortela.jpg" alt="Limonada com hortelã" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid #0F0F0E">
+<div style="min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em">Limonada com hortelã</div>
+<div style="flex: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px">R$ 16</div>
+</div>
+<div style="font-size: 15px; color: #55524B">Sem álcool, feita na hora.</div>
+</div>
+</div>
+</div>
+<p style="margin: 0; font-size: 14px; color: #55524B"></p>
+</div>
+</section>
+
+<section id="reserva">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 48px 64px">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -0.03em">Guarde a sua mesa.</h2>
+<p style="margin: 0; max-width: 440px; color: #CFCAC0">Reservas para até 8 pessoas pelo site. Para grupos maiores e eventos fechados, fale com a gente pelo telefone.</p>
+</div>
+<div style="flex: 1 1 460px; min-width: 0; padding: 32px; border-radius: 20px; background: #1A1A18; border: 1px solid #33322E; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="r-nome" style="font-size: 14px; font-weight: 500; color: #CFCAC0">Nome</label>
+<input id="r-nome" type="text" autocomplete="name" style="height: 50px; padding: 0 16px; border-radius: 10px; border: 1px solid #55524B; background: #0F0F0E; color: #F2EFE9; box-sizing: border-box; width: 100%">
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 150px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<label for="r-data" style="font-size: 14px; font-weight: 500; color: #CFCAC0">Data</label>
+<input id="r-data" type="date" style="height: 50px; padding: 0 16px; border-radius: 10px; border: 1px solid #55524B; background: #0F0F0E; color: #F2EFE9; color-scheme: dark; box-sizing: border-box; width: 100%">
+</div>
+<div style="flex: 1 1 120px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<label for="r-hora" style="font-size: 14px; font-weight: 500; color: #CFCAC0">Horário</label>
+<select id="r-hora" style="height: 50px; padding: 0 12px; border-radius: 10px; border: 1px solid #55524B; background: #0F0F0E; color: #F2EFE9; box-sizing: border-box; width: 100%">
+<option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option>
+</select>
+</div>
+<div style="flex: 1 1 120px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<label for="r-pessoas" style="font-size: 14px; font-weight: 500; color: #CFCAC0">Pessoas</label>
+<select id="r-pessoas" style="height: 50px; padding: 0 12px; border-radius: 10px; border: 1px solid #55524B; background: #0F0F0E; color: #F2EFE9; box-sizing: border-box; width: 100%">
+<option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option>
+</select>
+</div>
+</div>
+<button type="button" id="r-btn" style="min-height: 54px; border: 0; border-radius: 999px; background: var(--accent); color: #0F0F0E; font: 600 17px Inter, sans-serif; cursor: pointer">Solicitar reserva</button>
+<div id="r-ok" hidden role="status" style="padding: 14px 16px; border-radius: 10px; background: #0F0F0E; border: 1px solid #55524B; font-size: 15px; color: #F2EFE9">Pedido recebido. Este formulário é uma demonstração e nenhuma reserva foi feita.</div>
+
+</div>
+</div>
+</section>
+
+<footer id="contato" style="border-top: 1px solid #2A2926">
+<div style="max-width: 1240px; margin: 0 auto; padding: 64px 32px 40px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px 64px">
+<div style="flex: 2 1 300px; min-width: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(40px, 6vw, 72px); line-height: 0.95; letter-spacing: -0.04em">Brasa <span style="color: var(--accent)">&amp;</span> Sal</div>
+<div style="flex: 1 1 200px; min-width: 0; font-size: 15px; color: #CFCAC0">
+<div style="margin-bottom: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #B5B0A6">Horários</div>
+Terça a sábado, 19h às 23h30<br>Domingo, 12h às 17h<br>Segunda, fechado
+</div>
+<div style="flex: 1 1 200px; min-width: 0; font-size: 15px; color: #CFCAC0">
+<div style="margin-bottom: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #B5B0A6">Onde</div>
+[ENDEREÇO DO RESTAURANTE]<br>[TELEFONE]<br>[E-MAIL]
+</div>
+</div>
+<div style="padding-top: 24px; border-top: 1px solid #2A2926; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #B5B0A6">
+<div>Projeto conceitual Restaurante.</div>
+<div>Brasa & Sal</div>
+</div>
+</div>
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('.tab').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    document.querySelectorAll('.panel').forEach(function(p){p.hidden=p.dataset.panel!==b.dataset.tab});
+  });
+});
+document.getElementById('r-btn').addEventListener('click',function(){document.getElementById('r-ok').hidden=false});
+</script>
+</body>
+</html>

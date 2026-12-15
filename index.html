@@ -44,15 +44,7 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:2px solid 
 </div>
 </div>
 <div style="flex: 1 1 360px; min-width: 0; display: flex; justify-content: center">
-<svg viewBox="0 0 400 400" aria-hidden="true" style="width: 100%; max-width: 440px; height: auto">
-<circle cx="200" cy="200" r="196" fill="#1A1A18" stroke="#33322E" stroke-width="2"/>
-<circle cx="200" cy="200" r="150" fill="#F2EFE9"/>
-<circle cx="200" cy="200" r="112" fill="none" stroke="#D8D3C8" stroke-width="2"/>
-<path d="M200 118c34 30 52 56 52 84a52 52 0 0 1-104 0c0-20 10-36 24-50 2 16 8 24 16 28-4-22 0-42 12-62z" fill="var(--accent)"/>
-<path d="M200 190c14 14 20 24 20 34a20 20 0 0 1-40 0c0-10 6-20 20-34z" fill="#0F0F0E"/>
-<circle cx="322" cy="92" r="26" fill="var(--accent)"/>
-<circle cx="70" cy="318" r="14" fill="#F2EFE9"/>
-</svg>
+<video id="fogo" autoplay muted loop playsinline preload="auto" poster="fogo.jpg" aria-label="Fogo aceso" style="width: 100%; max-width: 480px; aspect-ratio: 1 / 1; object-fit: cover; display: block; mix-blend-mode: screen; -webkit-mask-image: linear-gradient(to right, transparent, #000 14%, #000 86%, transparent), linear-gradient(to bottom, transparent, #000 16%, #000 90%, transparent); -webkit-mask-composite: source-in; mask-image: linear-gradient(to right, transparent, #000 14%, #000 86%, transparent), linear-gradient(to bottom, transparent, #000 16%, #000 90%, transparent); mask-composite: intersect"><source src="fogo.mp4" type="video/mp4"></video>
 </div>
 </section>
 
@@ -234,7 +226,7 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:2px solid 
 </div>
 </div>
 </div>
-<p style="margin: 0; font-size: 14px; color: #55524B"></p>
+<p style="margin: 0; font-size: 14px; color: #55524B">Cardápio de demonstração. Pratos, bebidas e preços são ilustrativos.</p>
 </div>
 </section>
 
@@ -288,8 +280,8 @@ Terça a sábado, 19h às 23h30<br>Domingo, 12h às 17h<br>Segunda, fechado
 </div>
 </div>
 <div style="padding-top: 24px; border-top: 1px solid #2A2926; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #B5B0A6">
-<div>Projeto conceitual Restaurante.</div>
-<div>Brasa & Sal</div>
+<div>Projeto conceitual de portfólio. Restaurante fictício.</div>
+<div>Site criado por [NOME DO SEU ESTÚDIO]</div>
 </div>
 </div>
 </footer>
@@ -303,6 +295,12 @@ document.querySelectorAll('.tab').forEach(function(b){
   });
 });
 document.getElementById('r-btn').addEventListener('click',function(){document.getElementById('r-ok').hidden=false});
+</script>
+<script>
+(function(){
+  var v=document.getElementById('fogo'); if(!v) return;
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){ v.removeAttribute('autoplay'); v.pause(); }
+})();
 </script>
 </body>
 </html>
